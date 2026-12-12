@@ -12,6 +12,7 @@ export const shapes: Point[][] = [
 export const sampleLengths = [28178,35966,23148,469,18750,13033,13149,11595]
 export const sampleRate = 1193181 / 54
 export const biosTick = 65536 / 1193181 * 1000
+export const flameTips: Point[] = [[6.8,.4],[2.5,1.1],[5.3,1.7],[8,.65],[6,1.4]]
 export const defaults: Settings = {mode:'off', level:1, rows:0, sound:true}
 type Phase = 'start' | 'arrival' | 'incoming' | 'play' | 'contact' | 'hit' | 'clearing' | 'lines' | 'reward' | 'bonus' | 'level' | 'ending' | 'over'
 type Effect = { sample: number; elapsed: number; pulses: number }
@@ -90,6 +91,7 @@ export class Game {
     return this.turn.distance * (1-progress) * (1-progress*progress)
   }
   face = 0
+  flameMotion: {from: Point; started: number} | null = null
   tick = 0
   tickTime = 0
   gravity = 0
@@ -125,7 +127,18 @@ export class Game {
     return Math.floor(this.seed * limit / 0x100000000)
   }
   addScore(points: number) { this.score = (this.score + points) | 0 }
-  changeFace() { this.face = (this.face + 1 + this.random(4)) % 5 }
+  flameTip(fraction = this.remainder): Point {
+    const target = flameTips[this.face]
+    if (!this.flameMotion) return target
+    const {from, started} = this.flameMotion
+    const remaining = remainingShift(this.animationTime+fraction, started, 2*biosTick)
+    return [target[0]+(from[0]-target[0])*remaining, target[1]+(from[1]-target[1])*remaining]
+  }
+  changeFace() {
+    // Sample at the simulation boundary, even when advancing several ticks at once.
+    this.flameMotion = {from:this.flameTip(0), started:this.animationTime}
+    this.face = (this.face + 1 + this.random(4)) % 5
+  }
   solid(x: number, y: number) {
     if (x < 0 || x >= 90 || y >= 192) return true
     return y >= 0 && this.board[Math.floor(y / 8)][Math.floor(x / 9)] !== 0

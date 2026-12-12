@@ -1,4 +1,4 @@
-import { shapes, type Game, type Settings } from './game'
+import { shapes, flameTips, type Game, type Settings, type Point } from './game'
 import panelsUrl from './assets/panels-4x.png'
 import walkUrl from './assets/walk-4x.png'
 import redWalkUrl from './assets/walk-red-4x.png'
@@ -18,7 +18,7 @@ import cupUrl from './assets/menu-cup.svg'
 import podiumUrl from './assets/menu-podium.svg'
 import nextUrl from './assets/next-4x.webp'
 import gameOverUrl from './assets/game-over-4x.webp'
-import { flames, impacts, stains } from './impact-art'
+import { drawFlame, impacts, stains } from './impact-art'
 import metrics from './assets/vga.json'
 
 export const levels = ['The Easiest','Very Easy',"Children's",'Very Simple','Still Simple',
@@ -113,7 +113,21 @@ function statBar(c: Context,x: number,y: number,width: number,kind: number) {
   if (width>2*cap) c.drawImage(tileStrip,sx+6,0,24,32,x+cap,y,width-2*cap,8)
   c.drawImage(tileStrip,sx+30,0,6,32,x+width-cap,y,cap,8)
 }
-function frame(c: Context,deaths: number,face: number,alive: number,surface: HTMLCanvasElement) {
+const candleX=235.5, candleY=160.25
+function candle(c: Context,[x,y]: Point,time: number) {
+  c.save()
+  c.translate(candleX,candleY)
+  // Two gentle oscillations keep a held pose alive between game events.
+  drawFlame(c,x+.55*Math.sin(time*.008)+.2*Math.sin(time*.017),y+.32*Math.sin(time*.011))
+  c.restore()
+}
+export function menuCandle(c: Context,time: number) {
+  if (!animate('svicka')) return
+  // Restore just the mural behind the flame before drawing the next silhouette.
+  c.drawImage(mural,(candleX-209)*4,(candleY-3)*4,36,56,candleX,candleY,9,14)
+  candle(c,flameTips[0],time)
+}
+function frame(c: Context,deaths: number,alive: number,surface: HTMLCanvasElement) {
   c.setTransform(c.canvas.width/320,0,0,c.canvas.height/200,0,0)
   c.imageSmoothingEnabled=false
   c.drawImage(surface,0,0,320,200)
@@ -122,12 +136,12 @@ function frame(c: Context,deaths: number,face: number,alive: number,surface: HTM
     const height=Math.round(101*alive/20)+1
     c.drawImage(gauge,0,(102-height)*4,16,height*4,220,115-height,4,height)
   }
-  c.drawImage(flames[face],235.5,160.25,9,14)
   print(c,String(deaths),276,158,'center')
   c.drawImage(credit,8,194,304,5)
 }
 export function menu(c: Context,s: Settings,name: string,results: Result[],editing: boolean) {
-  frame(c,0,0,0,menuSurface)
+  frame(c,0,0,menuSurface)
+  candle(c,flameTips[0],animate('svicka') ? performance.now() : 0)
   c.drawImage(menuKeys,2,2+230/4,748/4,264/4)
   c.drawImage(menuPlate,2,2,207,189)
   c.drawImage(enterLemming,2+18/4,2+223/4,58/4,61/4)
@@ -192,7 +206,9 @@ function closingBand(c: Context, tiles: number[], marks: number[], y: number, he
 }
 
 export function play(c: Context,g: Game) {
-  frame(c,g.deaths,g.face,g.walkers.length,playSurface)
+  frame(c,g.deaths,g.walkers.length,playSurface)
+  if (animate('svicka')) candle(c,g.flameTip(),g.animationTime+g.remainder)
+  else candle(c,flameTips[g.face],0)
   // The labels and their yellow glyphs are taken from the reference panel.
   c.drawImage(labels,6,5,39,26)
   print(c,String(g.score),107,5,'right')

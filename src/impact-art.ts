@@ -52,10 +52,9 @@ export const stains=[
   })
 ]
 
-// Each audio pulse selects one of the original five flame poses.
-const tips=[[6.8,.4],[2.5,1.1],[5.3,1.7],[8,.65],[6,1.4]]
-export const flames=tips.map(([x,y])=>drawing(9,14,c=>{
+// Both coloured contours follow the same tip. The base stays on the wick.
+export function drawFlame(c: Brush,x: number,y: number) {
   fill(c,'#fc9133',`M4.5 12.3 Q.5 11 2.2 7.9 Q3.8 6.4 ${x} ${y} Q${x+.9} 4.5 6.2 6.5 Q8.6 10.4 4.5 12.3Z`)
   fill(c,'#ffdd61',`M4.4 11.7 Q2.3 10.5 3.6 8.3 L${x} ${y+2.25} Q4.9 6.8 5.9 8 Q7.2 10.6 4.4 11.7Z`)
   fill(c,'#fff4bf','M4.4 11.2 Q3.55 10.2 4.7 8.55 Q5.9 10.2 4.4 11.2Z')
-}))
+}

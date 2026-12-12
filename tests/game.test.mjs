@@ -12,6 +12,26 @@ const { Game, defaults, biosTick, hitValue, nextSeed, sampleRate, sampleLengths 
 )
 const create = (mode = 'off') => new Game({...defaults, mode, sound:false}, 12345678)
 
+test('plamen naváže na rozkreslenou polohu a při obnovení zachová čas i losy', () => {
+  const game=create()
+  const seed=game.seed, initial=game.flameTip()
+  game.changeFace()
+  assert.equal(game.seed,nextSeed(seed))
+  assert.deepEqual(game.flameTip(),initial)
+  game.advance(31)
+  const halfway=game.flameTip()
+  assert.notDeepEqual(halfway,initial)
+  game.changeFace()
+  assert.equal(game.seed,nextSeed(nextSeed(seed)))
+  game.flameTip().forEach((v,i)=>assert.ok(Math.abs(v-halfway[i])<1e-10))
+  game.advance(.5)
+  const restored=Object.assign(create(),JSON.parse(JSON.stringify(game)))
+  game.advance(180)
+  for (let i=0;i<180;i++) restored.advance(1)
+  assert.deepEqual(restored.flameTip(),game.flameTip())
+  assert.equal(restored.seed,game.seed)
+})
+
 test('MIX losuje při narození obě barvy a vybírá volné místo pro celé tělo', () => {
   const colors=new Set()
   for (let seed=0;seed<64;seed++) {

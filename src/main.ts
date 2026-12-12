@@ -1,5 +1,5 @@
 import { defaults, Game, type Control, type Settings } from './game'
-import { levels, menu, play, prepare, textWidth, type Result } from './render'
+import { levels, menu, menuCandle, play, prepare, textWidth, type Result } from './render'
 import { AudioPlayer } from './audio'
 
 const el=<T extends HTMLElement=HTMLElement>(id: string)=>document.getElementById(id) as T
@@ -210,6 +210,7 @@ function frame(time: number) {
   advance(time)
   audio.sync(paused || !settings.sound?null:game?.effect ?? null)
   if (active() && !paused) paint()
+  else if (!game && loaded) menuCandle(ctx,time)
   requestAnimationFrame(frame)
 }
 void prepare().then(()=>{ loaded=true; update(); requestAnimationFrame(frame) })
