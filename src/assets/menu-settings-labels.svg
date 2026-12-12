@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="756" height="172" viewBox="-12 0 756 172" role="img" aria-labelledby="title">
+  <title id="title">KILLMODE, LEVEL, LINES, YOUR NAME</title>
+  <defs>
+    <!-- Glyphs on the five-row menu lettering grid, at fourfold scale. -->
+    <path id="K" d="M0 0H4V8.2L8.1 0H12L6.6 9.7L12 20H7.9L4 11.9V20H0Z"/>
+    <path id="I" d="M0 0H4V20H0Z"/>
+    <path id="short-L" d="M0 0H4V16H8V20H0Z"/>
+    <path id="L" d="M0 0H4V16H12V20H0Z"/>
+    <path id="M" d="M0 20V0H4L10 9.9L16 0H20V20H16V6.8L10.9 15.6H9.1L4 6.8V20Z"/>
+    <path id="O" fill-rule="evenodd" d="M6 0C11.1 0 12 1.8 12 6V14C12 18.2 11.1 20 6 20S0 18.2 0 14V6C0 1.8.9 0 6 0ZM6 3.8C4.3 3.8 4 4.4 4 6.3V13.7C4 15.6 4.3 16.2 6 16.2S8 15.6 8 13.7V6.3C8 4.4 7.7 3.8 6 3.8Z"/>
+    <path id="D" fill-rule="evenodd" d="M0 0H5.4Q12 0 12 6.6V13.4Q12 20 5.4 20H0ZM4 3.8V16.2H5.5Q8 16.2 8 13.4V6.6Q8 3.8 5.5 3.8Z"/>
+    <path id="E" d="M0 0H12V3.9H4V8H8V12H4V16.1H12V20H0Z"/>
+    <path id="V" d="M0 0H3.9L4.2 8.3Q4.3 12.1 6 15.8Q7.7 12.1 7.8 8.3L8.1 0H12L11.6 9.3Q11.4 14.1 7.8 20H4.2Q.6 14.1.4 9.3Z"/>
+    <path id="N" d="M0 0H3.9L12 13.2V0H16V20H12.1L4 6.8V20H0Z"/>
+    <path id="S" d="M12 0V3.8H5.7Q3.8 3.8 3.8 5.7Q3.8 7.3 5.6 7.9L8.1 8.7Q12 10 12 14.1V14.6Q12 20 6.5 20H0V16.2H6.3Q8.2 16.2 8.2 14.3Q8.2 12.7 6.4 12.1L3.9 11.3Q0 10 0 5.9V5.4Q0 0 5.5 0Z"/>
+    <g id="captions">
+      <g>
+        <use href="#K"/><use href="#I" x="16"/><use href="#short-L" x="24"/><use href="#short-L" x="36"/>
+        <path d="M44 8H52V12H44Z"/>
+        <use href="#M" x="56"/><use href="#O" x="80"/><use href="#D" x="96"/><use href="#E" x="112"/>
+      </g>
+      <g transform="translate(316)">
+        <use href="#L"/><use href="#E" x="16"/><use href="#V" x="32"/><use href="#E" x="48"/><use href="#L" x="64"/>
+      </g>
+      <g transform="translate(668)">
+        <use href="#L"/><use href="#I" x="16"/><use href="#N" x="24"/><use href="#E" x="44"/><use href="#S" x="60"/>
+      </g>
+      <!-- YOUR NAME starts three DOS pixels left of KILLMODE, 38 rows below. -->
+      <g transform="translate(-12 152)">
+        <!-- Y, O, U, R -->
+        <path d="M0 0H4V4.6Q4 7.5 6 9.2Q8 7.5 8 4.6V0H12V4.7Q12 8.8 8 12V20H4V12Q0 8.8 0 4.7Z"/>
+        <use href="#O" x="16"/>
+        <path transform="translate(32)" d="M0 0H4V14Q4 16.3 6 16.3T8 14V0H12V14Q12 20 6 20T0 14Z"/>
+        <path transform="translate(48)" fill-rule="evenodd" d="M0 0H6.7Q12 0 12 5.9Q12 10.4 7.5 11.6L12 20H7.8L4 12.2V20H0ZM4 3.6V8.6H6Q8.2 8.6 8.2 6.1T6 3.6Z"/>
+        <!-- The diagonal on this N starts lower and the M has a shallower notch. -->
+        <path transform="translate(72)" d="M0 0H4V6.6L12 14.1V0H16V20H12V18.7L4 11.2V20H0Z"/>
+        <path transform="translate(92)" fill-rule="evenodd" d="M0 20V5.8Q0 0 6 0T12 5.8V20H8V11.8H4V20ZM4 8.2H8V5.9Q8 3.7 6 3.7T4 5.9Z"/>
+        <path transform="translate(108)" d="M0 20V0H4L10 8L16 0H20V20H16V5.6L11 12H9L4 5.6V20Z"/>
+        <use href="#E" x="132"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#captions" x="4" fill="#616161"/>
+  <use href="#captions" fill="#cacaca"/>
+</svg>

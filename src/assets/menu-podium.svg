@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="361" height="131" viewBox="0 0 361 131">
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2=".28" y2="1">
+      <stop stop-color="#b6b6b6"/><stop offset=".46" stop-color="#c1c1c1"/><stop offset="1" stop-color="#bcbcbc"/>
+    </linearGradient>
+    <linearGradient id="front" x1=".2" y1="0" x2=".62" y2="1">
+      <stop stop-color="#bdbdbd"/><stop offset=".47" stop-color="#b4b4b4"/><stop offset="1" stop-color="#a8a8a8"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2=".43" y2="1">
+      <stop stop-color="#888"/><stop offset=".55" stop-color="#7c7c7c"/><stop offset="1" stop-color="#6c6c6c"/>
+    </linearGradient>
+    <linearGradient id="ink" x2=".12" y2="1">
+      <stop stop-color="#494949"/><stop offset=".5" stop-color="#505050"/><stop offset="1" stop-color="#363636"/>
+    </linearGradient>
+    <path id="two" d="M42.5 87.6 C43.1 81.8 47.1 78.9 52.9 78.9 C59.1 78.9 62.6 82.4 62.6 87.5
+      C62.6 91.9 59.8 94.7 56 97.6 L49.9 101.9 H62.7 V106.7 H42.7 V102.8
+      C43.6 99.9 47.4 96.9 51.5 93.7 C55.1 90.9 57.1 89.2 57.1 87.1
+      C57.1 84.9 55.8 83.7 53 83.7 C50.4 83.7 48.5 85.1 48.1 87.6 Z"/>
+    <path id="one" d="M136.1 49.4 Q142.3 47.2 145.4 42.6 H150.2 V65.2 H155.7 V71.4 H139.2 V65.2 H144.2
+      V51.5 Q141.5 53.8 138.9 55 L136.1 54.3 Z"/>
+    <path id="three" d="M233.2 91.7 C233.6 85.8 237.8 82.6 243.6 82.6 C249.5 82.6 253.3 85.7 253.3 90.8
+      Q253.3 95 249 97.1 Q254.2 99 254.2 104 C254.2 109.2 249.5 112.1 243.6 112.1
+      C237.5 112.1 233.4 108.9 233 103.4 H238.5 Q239.1 107.4 243.6 107.4
+      Q248.1 107.4 248.1 103.6 Q248.1 99.7 242.7 99.7 H240.9 V95.1 H242.8
+      Q247.6 95.1 247.6 91.4 Q247.6 87.5 243.3 87.5 Q239.1 87.5 238.9 91.7 Z"/>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- A single front plate spans all three places. The right-hand faces recede to the rear. -->
+    <path d="M5 69 Q5 67.7 7.3 66.5 L44.8 46.5 Q45.6 46 47 46 H93 V30
+      Q93 28.5 95.3 27.3 L147.1 5 Q148.3 4.4 150 4.4 H265.1 Q268.5 4.4 268.5 8
+      V46.6 H352.5 Q356.5 46.6 356.5 50.2 V100.4 Q356.5 101.2 355.4 101.7
+      L300.2 124.3 H8.3 Q5 124.3 5 120.5 Z" fill="#777" stroke="#616161" stroke-width="1.5"/>
+    <path d="M7.5 68.5 L45.6 48 H93.5 V69.7 Z M94.3 29.5 L149 6 H266.4 L200 30.7 Z
+      M200 73.1 L268.5 48.3 H354.6 L297.8 74.4 Z" fill="url(#top)"/>
+    <path d="M200 30.7 L266.8 7.5 V46.7 L200 72.4 Z M297.9 75.1 L355.3 49.8 V99.3 L298.3 121.8 Z" fill="url(#side)"/>
+    <path d="M7.5 69.2 H93.8 V30.6 H199.2 V73.8 H296.8 V119.6 H7.5 Z" fill="url(#front)"/>
+    <g fill="none">
+      <path d="M8.2 68.6 L46 48.8 H92.7 M94.7 29.4 L149.1 6.8 H264.6 M201.9 72.5 L268.6 48.8 H352.8"
+        stroke="#e0e0e0" stroke-width="1.05"/>
+      <path d="M7.7 69.3 H93.6 M95 30 H198.2 M201.2 73.8 H296.3" stroke="#f4f4f4" stroke-width="1.9"/>
+      <path d="M199.7 31 L266.4 7.3 M297.5 74.7 L354.8 49.4" stroke="#d4d4d4" stroke-width="1.2"/>
+      <path d="M93.6 31.7 V68 M199.5 32 V71.8 M297.8 76.4 V119.6" stroke="#848484" stroke-width="1.25"/>
+      <path d="M8.6 118.9 H295.1" stroke="#dedede" stroke-width="1.35"/>
+      <path d="M8.7 123.2 H298.7 L354.7 100.2" stroke="#606060" stroke-width="1.5"/>
+    </g>
+    <!-- A narrow light edge under the dark engraved strokes follows the original lettering. -->
+    <g fill="#dedede" transform="translate(.45 .75)"><use href="#two"/><use href="#one"/><use href="#three"/></g>
+    <g fill="url(#ink)" stroke="#444" stroke-width=".4"><use href="#two"/><use href="#one"/><use href="#three"/></g>
+  </g>
+</svg>

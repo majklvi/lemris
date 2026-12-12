@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="748" height="264" viewBox="0 230 748 264" role="img" aria-labelledby="title">
+  <title id="title">ENTER, TAB, ←, →, ↑, ↓</title>
+  <defs>
+    <linearGradient id="face" x2=".7" y2="1">
+      <stop stop-color="#c5c5c5"/><stop offset=".45" stop-color="#b9b9b9"/><stop offset="1" stop-color="#aaa"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".8" y2="1">
+      <stop stop-color="#fbfbfb"/><stop offset=".42" stop-color="#ddd"/><stop offset=".58" stop-color="#959595"/><stop offset="1" stop-color="#666"/>
+    </linearGradient>
+    <linearGradient id="ink" x2="0" y2="1">
+      <stop stop-color="#3c3c3c"/><stop offset="1" stop-color="#505050"/>
+    </linearGradient>
+    <g id="key">
+      <rect width="56" height="52" rx="6" fill="url(#rim)"/>
+      <rect x="3.5" y="3.5" width="49" height="44.6" rx="3" fill="url(#face)"/>
+      <path d="M2 45.6V6.6Q2 2 6.6 2H49.6" fill="none" stroke="#f6f6f6" stroke-width="2.1" stroke-linecap="round"/>
+      <path d="M54.4 6.2V45.2Q54.4 50.6 49.3 50.6H6.1" fill="none" stroke="#545454" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M6.5 47.6H49.4" fill="none" stroke="#cdcdcd" stroke-width="1"/>
+    </g>
+    <path id="arrow" d="M6-12V-4H-12V4H6V12L18 0Z" transform="translate(-3)"/>
+    <path id="E" d="M0 0H12V3.9H4V8H9V12H4V16.1H12V20H0Z"/>
+    <path id="T" d="M0 0H12V3.9H8V20H4V3.9H0Z"/>
+    <g id="legends" fill-rule="evenodd">
+      <g transform="translate(16 296)">
+        <use href="#E"/>
+        <path transform="translate(16)" d="M0 0H4L12 12.6V0H16V20H12L4 7.4V20H0Z"/>
+        <use href="#T" x="36"/><use href="#E" x="52"/>
+        <path transform="translate(68)" d="M0 0H7.2Q12 0 12 4.7V7.5Q12 11 7.6 11.6L12 20H7.7L4 12.4V20H0ZM4 3.7V8.6H6.7Q8.2 8.6 8.2 7.1V5.1Q8.2 3.7 6.7 3.7Z"/>
+      </g>
+      <path d="M72 264H76V288H68V292L60 286L68 280V284H72Z"/>
+      <g transform="translate(36 400)">
+        <use href="#T"/>
+        <path transform="translate(16)" d="M0 20V3Q0 0 3 0H9Q12 0 12 3V20H8V12H4V20ZM4 4V8H8V4Z"/>
+        <path transform="translate(32)" d="M0 0H7.8Q12 0 12 4.2V7Q12 9.2 10.1 10Q12 10.8 12 13.2V15.8Q12 20 7.8 20H0ZM4 3.7V8.2H6.6Q8.2 8.2 8.2 6.5V5.3Q8.2 3.7 6.6 3.7ZM4 11.8V16.3H6.6Q8.2 16.3 8.2 14.7V13.4Q8.2 11.8 6.6 11.8Z"/>
+      </g>
+      <use href="#arrow" transform="translate(364 408) rotate(180) scale(.8 1)"/>
+      <use href="#arrow" transform="translate(424 408) scale(.8 1)"/>
+      <use href="#arrow" transform="translate(716 410) rotate(-90) scale(.68 1)"/>
+      <use href="#arrow" transform="translate(716 466) rotate(90) scale(.68 1)"/>
+    </g>
+  </defs>
+  <!-- The exposed corners use the same quarter-opacity metal as the menu sheet. -->
+  <path fill="#828282" opacity=".25" d="M50 231H111V275H50Z M7 275H111V331H7Z M17 383H98V437H17Z M334 383H455V437H334Z M686 383H746V437H686Z M686 439H746V493H686Z"/>
+  <!-- Enter's upper left corner sits behind the original foreground lemming. -->
+  <path d="M57 232H102Q108 232 108 238V322Q108 328 102 328H14Q8 328 8 322V282Q8 276 14 276H52V238Q52 232 57 232Z" fill="url(#rim)"/>
+  <path d="M58 235.7H101.4Q104.4 235.7 104.4 238.8V320.9Q104.4 324.1 101.3 324.1H14.6Q11.6 324.1 11.6 321V282.9Q11.6 279.7 14.7 279.7H52Q55.7 279.7 55.7 276V238.8Q55.7 235.7 58 235.7Z" fill="url(#face)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 321V282.8Q10 278 14.7 278H52Q53.9 278 53.9 276V239Q53.9 234 58 234H101.3" stroke="#f6f6f6" stroke-width="2.1"/>
+    <path d="M106.5 238V321.4Q106.5 326.5 101.8 326.5H14" stroke="#545454" stroke-width="1.5"/>
+    <path d="M14.5 323.7H101.5" stroke="#cdcdcd"/>
+  </g>
+  <use href="#key" transform="translate(20 384) scale(1.35714286 1)"/>
+  <use href="#key" x="336" y="384"/><use href="#key" x="396" y="384"/>
+  <use href="#key" x="688" y="384"/><use href="#key" x="688" y="440"/>
+  <use href="#legends" y=".75" fill="#d0d0d0"/>
+  <use href="#legends" fill="url(#ink)"/>
+</svg>

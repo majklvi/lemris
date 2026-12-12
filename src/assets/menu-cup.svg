@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="225" viewBox="0 0 180 225">
+  <defs>
+    <linearGradient id="silver">
+      <stop stop-color="#777"/><stop offset=".08" stop-color="#c5c5c5"/>
+      <stop offset=".19" stop-color="#fafafa"/><stop offset=".29" stop-color="#d0d0d0"/>
+      <stop offset=".53" stop-color="#bdbdbd"/><stop offset=".79" stop-color="#aaa"/>
+      <stop offset=".94" stop-color="#858585"/><stop offset="1" stop-color="#b1b1b1"/>
+    </linearGradient>
+    <linearGradient id="turn" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#787878"/><stop offset=".2" stop-color="#dadada"/>
+      <stop offset=".38" stop-color="#f8f8f8"/><stop offset=".6" stop-color="#bbb"/>
+      <stop offset="1" stop-color="#626262"/>
+    </linearGradient>
+    <linearGradient id="inside" x2=".12" y2="1">
+      <stop stop-color="#555"/><stop offset=".52" stop-color="#878787"/><stop offset="1" stop-color="#d4d4d4"/>
+    </linearGradient>
+    <linearGradient id="baseShade" x2="0" y2="1">
+      <stop stop-color="#393939" stop-opacity="0"/><stop offset=".65" stop-color="#393939" stop-opacity="0"/>
+      <stop offset="1" stop-color="#393939" stop-opacity=".36"/>
+    </linearGradient>
+    <linearGradient id="skin" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#ffce91"/><stop offset=".65" stop-color="#ffb675"/><stop offset="1" stop-color="#eb9063"/>
+    </linearGradient>
+    <linearGradient id="hair" x1=".25" y1="0" x2=".7" y2="1">
+      <stop stop-color="#51b822"/><stop offset=".43" stop-color="#218c0c"/><stop offset="1" stop-color="#07570a"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".25" y2="1">
+      <stop stop-color="#4368fa"/><stop offset=".45" stop-color="#183fdc"/><stop offset="1" stop-color="#101882"/>
+    </linearGradient>
+    <path id="bowl" d="M17 60 C18.5 98 27 136 52 157 C62 165 73 170 89 171
+      C107 171.5 119 165 132 154 C153 134 160 99 164 60 Q91 79 17 60Z"/>
+    <path id="one" d="M73 105 Q81 100 87 88.5 L102 88.5 L102 135.5 L107.5 135.5
+      L107.5 147 L79.5 147 L79.5 135.5 L85.5 135.5 L85.5 108 Q80 112 73 114Z"/>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- The foot and the turned stem sit behind the bottom of the bowl. -->
+    <path d="M47.5 204 Q51 199 73 194.5 Q89 191.5 109 195 Q130 198 134 204
+      L134 210.5 C131 222 51 223 47.5 210Z" fill="url(#turn)" stroke="#626262" stroke-width="1.5"/>
+    <ellipse cx="90.7" cy="205.2" rx="42.3" ry="9.3" fill="url(#silver)" stroke="#888"/>
+    <path d="M52 204.5 Q54 199.7 73 197.6 M54 208 Q62 212.7 81 213" fill="none" stroke="#f4f4f4" stroke-width="1.5"/>
+    <path d="M79 183 Q79.2 191 72.2 195.9 C69 199.9 78 202.5 90.5 202.5
+      C104 202.5 114 199.4 109.9 195.9 Q102.5 190.5 102.2 183Z" fill="url(#silver)" stroke="#676767" stroke-width="1.4"/>
+    <ellipse cx="90.7" cy="182.5" rx="16.3" ry="5.1" fill="url(#turn)" stroke="#656565"/>
+    <path d="M79 174.3 Q90 178 102.5 174.2 L102.7 180.5 Q91 185 78.9 180.5Z" fill="url(#silver)" stroke="#767676"/>
+    <ellipse cx="90.7" cy="171" rx="19" ry="5.7" fill="url(#turn)" stroke="#686868"/>
+    <!-- The two small loops disappear behind the sides of the cup. -->
+    <path d="M9 55 C7.2 76 8.5 83.8 23.8 94 M172.2 55 C174 75.5 169.8 87.6 156 94"
+      fill="none" stroke="#606060" stroke-width="7.5"/>
+    <path d="M8.8 55 C7.5 75.6 9.5 83.4 23.2 92 M172 55 C173.5 75 168.8 86.8 156 93"
+      fill="none" stroke="url(#silver)" stroke-width="4.3"/>
+    <use href="#bowl" fill="url(#silver)" stroke="#616161" stroke-width="1.7"/>
+    <use href="#bowl" fill="url(#baseShade)"/>
+    <path d="M20 70 C23 107 34 145 63 160" fill="none" stroke="#eee" stroke-opacity=".72" stroke-width="1.3"/>
+    <path d="M157.4 94 C152.5 126 140.4 150 117.1 163" fill="none" stroke="#eee" stroke-opacity=".56" stroke-width="1.1"/>
+    <use href="#one" fill="#686868" stroke="#616161" stroke-width="2.4"/>
+    <use href="#one" fill="url(#silver)" stroke="#999" stroke-width="1" transform="translate(0 -1)"/>
+    <path d="M75.2 110 L75.2 105.9 Q83.2 100.6 88.2 91 L100 91 M81.5 144.3 L81.5 137.8 L87.6 137.8 L87.6 106"
+      stroke="#f4f4f4" stroke-width="1.45" fill="none"/>
+    <ellipse cx="90.7" cy="55" rx="84.8" ry="18.2" fill="url(#turn)" stroke="#626262" stroke-width="1.5"/>
+    <ellipse cx="90.8" cy="54.4" rx="77.9" ry="13.8" fill="url(#inside)" stroke="#888" stroke-width="1.1"/>
+    <path d="M10 55 C11.5 47.4 28 43.4 47.5 41.4 M12 60.2 C21 66.8 47 70.7 70 71.4"
+      fill="none" stroke="#fafafa" stroke-width="1.7"/>
+    <!-- The figure leans over the front lip, facing left, with both hands visible. -->
+    <path d="M102 42 C114 42 129 47 133 58 L132 66 Q121 69 110 67
+      L94 69 Q91 66 94 59Z" fill="url(#blue)" stroke="#1b278e" stroke-width="1.25"/>
+    <path d="M108 45 Q120 43.2 129 53 Q121 50.5 115 56 Q109.5 61 104 61"
+      fill="#405fff"/>
+    <path d="M73 23 C65 24 61 28.7 56.4 34.6 C51 40 47.2 48.2 47.2 54.8
+      C47.2 65.8 56 71.7 67.2 71.9 C81.7 72.2 93.4 64.5 101.9 55.8
+      Q111 47 112 37.5 Q98 21 73 23Z" fill="url(#skin)" stroke="#b97650" stroke-width="1.1"/>
+    <path d="M49 51 Q50 44.8 54.2 39" fill="none" stroke="#ffe0ad" stroke-width="1.45"/>
+    <path d="M80.4 38.5 Q84.5 34 89.4 39.9 Q91.4 42.8 89.7 43.4 Q87 42.7 85.6 40.8 Q83.4 39.7 81.2 40Z" fill="#331b14"/>
+    <ellipse cx="82.1" cy="46.4" rx="2.5" ry="2.7" fill="#1e1510"/>
+    <path d="M61 23 Q59.2 18.7 66.6 16.7 Q64.5 10 71.6 9 Q74.7 8.4 76.4 11.6
+      Q79.5 6.7 84.9 10.1 Q84.7 3.8 91 5.2 Q95.6 3.8 97.4 9 Q103.4 5.6 106.3 11.1
+      Q113.2 9.5 113.8 15.3 Q121.4 12.8 120.5 20.3 Q125.9 20.3 124.3 26.1
+      Q129.8 28 126 33.4 Q131.1 39.8 123.5 41.7 Q120.9 47.7 115.1 43.6
+      Q109.6 47.4 109 41 Q105.3 42.7 104.7 37 Q100.4 39.3 99.3 34.8
+      Q95.2 36.1 94.2 32 Q90.2 34.8 88.4 30.5 Q84.1 34.3 82.4 28.7
+      Q76.1 30.5 75.2 25.4 Q70.9 27.1 70.4 24.7 Q63.1 28.9 61 23Z"
+      fill="url(#hair)" stroke="#135513" stroke-width="1.05"/>
+    <g stroke="#126612" fill="none" stroke-width="1.35">
+      <path d="M67.2 19 Q71.1 20.1 72.5 16.1 Q76.9 17.6 77.8 13.2 M80 22.8 Q84.9 23.5 85.7 18 Q90.9 19.9 91.6 14.8"/>
+      <path d="M92.6 28.1 Q96.3 28.8 97.8 23.7 Q103 25 104.3 20.1 M105.4 32.2 Q111.2 32.2 111.5 26.6 M115.2 38.5 Q120 39.2 121.2 33.8"/>
+    </g>
+    <path d="M68.3 14.3 Q68.4 10.7 72.1 11.2 M86.9 10 Q87.4 6.6 90.9 7.1 M97.4 16.4 Q99 12.6 102 13.2"
+      fill="none" stroke="#65bd32" stroke-width="1.35"/>
+    <path d="M46 59.4 Q40.3 58.6 37.7 64 Q34.8 70.5 39.2 74.4 Q41.1 76.4 43.6 76.3
+      Q45.9 80 50.5 78.8 Q55.7 80.1 58.8 75.5 Q63 73.2 61.2 69.5 Q57.4 64.3 51.3 61.5Z"
+      fill="url(#skin)" stroke="#bd7652" stroke-width="1.05"/>
+    <path d="M43.6 76 Q42.1 73.9 42.4 71.5 M53.4 78 Q55.7 76.8 56.4 73.8"
+      fill="none" stroke="#d4875e" stroke-width="1"/>
+    <path d="M118 54.9 Q123 53.5 127 57.4 Q133.1 57.4 135.6 63.4 Q138.9 71 133.6 74.1
+      Q132.4 79.1 126.7 78.8 Q124.5 81 118 80.1 Q111 80.9 108.1 75.8
+      Q101.3 77.1 101.6 70.1 Q102.3 62.9 109.4 58.6Z" fill="url(#skin)" stroke="#bd7652" stroke-width="1.15"/>
+    <path d="M108.3 75.6 Q106.8 72.3 108.1 68.6 M126.4 78.8 Q128.4 77.3 128.3 73.8 M132.8 75.6 Q134.4 73.5 133.8 70"
+      fill="none" stroke="#d68c61" stroke-width="1.1"/>
+  </g>
+</svg>

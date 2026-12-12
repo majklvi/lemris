@@ -1,0 +1,18 @@
+node_modules/
+dist/
+__pycache__/
+/Lemris-offline.zip
+
+# Local DOS reference material and analysis notes
+/LEMRIS.EXE
+/mereni/
+/obrazky/
+/rozbor/
+/AGENTS.md
+/ANALYZA.md
+/MAPA-BINARKY.md
+/WEBOVA-VERZE.md
+/README.md
+/src/assets/mascot.png
+/src/assets/sprites.png
+/src/assets/vga.png

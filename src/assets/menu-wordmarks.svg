@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="828" height="338" viewBox="0 0 828 338">
+  <defs>
+    <!-- Paths follow the flat silver faces. The bevel extends beyond them. -->
+    <g id="letters" fill-rule="evenodd" stroke-linejoin="round">
+      <path d="M32.5 23.5 H59.5 V85.7 H161.8 V98.3 H32.5 Z"/>
+      <path d="M176 24.7 L178 22.8 H304 V37.8 H201.6 V55 H269.6 V66.6 H201.6 V85.7 H304 V98.2 H176 Z"/>
+      <path d="M320.2 23 H357.4 L396.8 72.9 L433.5 23 H476.4 V98.2 H451.2 V50.1 H441.8
+        L407.6 98.2 H385.4 L350.6 50.1 H342.3 V98.2 H320.2 Z"/>
+      <path d="M492 23 H601.7 Q605.1 23 607.8 26 L614.9 33.6 V58.4 L605.2 69.8 L614.9 77.3
+        V98.2 H592 V80 Q592 75.4 582.9 67.6 H514.8 V98.2 H492 Z
+        M514.8 35.6 V57.8 H583.3 Q588.4 57.8 593.5 50.4 V43.5 Q589.3 35.6 584.1 35.6 Z"/>
+      <path d="M630.8 23.2 H655.4 V98.2 H630.8 Z"/>
+      <path d="M680.2 23.1 H787 L796.1 33.5 V46.3 H771.6 Q769.7 36.3 763.5 36.3 H704.3
+        Q697.8 36.3 695.2 43.1 V49.5 Q698.1 56.9 704.2 56.9 H786.9 L796.3 65 V89.1 L787.3 98.1
+        H679.1 L671.5 91.4 V79.1 H694.6 Q697 87.6 703.4 87.6 H762.1 Q769.7 87.6 771.1 79.6
+        V72.6 Q768.1 65.8 762.4 65.8 H679 L671.2 58.2 V33.1 Q675.3 27.1 680.2 23.1 Z"/>
+      <g transform="translate(140 220)">
+        <path d="M25 13.6 H106.9 L112.2 18.1 V19.8 H93.1 L89 17.6 H46.1 Q40.8 17.6 39.9 23
+          Q40.7 28.1 45.7 28.1 H105.4 L113.4 32.7 V43.9 L107.4 49.5 H24.5 L19 45.5 V43.4 H38.7
+          L42.9 46 H87.3 Q92.9 46 94 40.1 Q93.1 34.8 88.4 34.8 H25.4 L19 30 V19.4 Z"/>
+        <path id="tee" d="M124 13.4 H221.6 V20.1 H182.8 V49.7 H162.9 V20.1 H124 Z"/>
+        <path id="ay" d="M230.8 49.6 V48 L267.7 13.6 H289.3 L326.3 48 V49.6 H310.1 L301.5 41.5
+          H255.9 L247.8 49.6 Z M261.1 37.6 H296.4 L279.2 18.6 Z"/>
+        <path d="M338.1 13.4 H424.7 L431.2 19.7 V26.9 L421.5 33.6 L431.4 38.3 V49.6 H412.7 V40.4
+          L407.1 34.2 H356.8 V49.6 H338.1 Z M356.8 18.4 V30.6 H402.7 Q408.2 30.6 410 24.6
+          Q408.1 18.4 402.9 18.4 Z"/>
+        <use href="#tee" x="319.1"/>
+        <path d="M57.6 69.8 H137.1 L143.3 76.1 V80.2 H122.5 L118.9 76.1 H77.7 Q72.5 76.1 69.8 82.4
+          V96.8 Q73.4 102.2 78.9 102.2 H115.3 Q120.9 102.2 121.8 97.4 H101.7 V91.3 H143.4 V100.4
+          L137.6 106.3 H57.3 L49.9 100.9 V77.4 Z"/>
+        <use href="#ay" transform="translate(-70.2 56.5) scale(.972 1)"/>
+        <path d="M259.9 69.9 H291.7 L318.3 93.4 L344.5 69.9 H374.5 V106.3 H356.2 V82.7 H351
+          L326.3 106.3 H310.7 L285.3 82.7 H278.5 V106.3 H259.9 Z"/>
+        <path d="M388.5 69.9 H479.6 V76.4 H406.6 V86.6 H456.3 V91.5 H406.6 V101.8 H479.5 V106.3 H388.5 Z"/>
+      </g>
+    </g>
+    <linearGradient id="face" x1="0" y1="0" x2=".09" y2="1">
+      <stop stop-color="#bfbfbf"/><stop offset=".14" stop-color="#afafaf"/>
+      <stop offset=".48" stop-color="#bcbcbc"/><stop offset=".8" stop-color="#b4b4b4"/><stop offset="1" stop-color="#bdbdbd"/>
+    </linearGradient>
+    <linearGradient id="bevel" x1=".1" y1="0" x2=".25" y2="1">
+      <stop stop-color="#a7a7a7"/><stop offset=".23" stop-color="#888"/>
+      <stop offset=".58" stop-color="#969696"/><stop offset="1" stop-color="#757575"/>
+    </linearGradient>
+    <mask id="upperLip" maskUnits="userSpaceOnUse" x="0" y="0" width="828" height="338">
+      <use href="#letters" fill="white"/><use href="#letters" fill="black" transform="translate(.6 1.8)"/>
+    </mask>
+    <mask id="lowerLip" maskUnits="userSpaceOnUse" x="0" y="0" width="828" height="338">
+      <use href="#letters" fill="white"/><use href="#letters" fill="black" transform="translate(-.3 -1.3)"/>
+    </mask>
+  </defs>
+  <use href="#letters" fill="#454545" stroke="#454545" stroke-width="8.5" transform="translate(0 3)"/>
+  <use href="#letters" fill="#717171" stroke="#676767" stroke-width="10" transform="translate(0 -.5)"/>
+  <use href="#letters" fill="#929292" stroke="url(#bevel)" stroke-width="6" transform="translate(-.45 -.5)"/>
+  <use href="#letters" fill="url(#face)" stroke="#b6b6b6" stroke-width="1.8"/>
+  <use href="#letters" fill="#f3f3f3" mask="url(#upperLip)"/>
+  <use href="#letters" fill="#dbdbdb" mask="url(#lowerLip)"/>
+</svg>
