@@ -1,5 +1,7 @@
 # Lemris pro web
 
+**[Hrát Lemris v prohlížeči](https://majklvi.github.io/lemris/)**
+
 Webový přepis hry Lemris od Jana „Cajti“ Zeithamla používá TypeScript a Canvas 2D. Obsahuje původní režimy KILLMODE Off a On i režim Mix se zelenými a červenými lumíky.
 
 ## Vývoj a sestavení
