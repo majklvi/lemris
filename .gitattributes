@@ -1,3 +1,6 @@
+* text=auto eol=lf
+# SVG files are also bundled as data URLs. Preserve their original bytes.
+*.svg -text
 *.bin binary
 *.png binary
 *.webp binary
