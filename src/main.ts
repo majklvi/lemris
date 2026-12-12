@@ -124,6 +124,22 @@ nameField.oninput=()=>{
   name=nameField.value=fitted; store('name',name)
 }
 nameField.onfocus=nameField.onblur=()=>requestAnimationFrame(paint)
+const fullscreen=el<HTMLButtonElement>('fullscreen')
+fullscreen.hidden=!document.fullscreenEnabled
+fullscreen.onclick=async event=>{
+  try {
+    if (document.fullscreenElement) await document.exitFullscreen()
+    else await document.documentElement.requestFullscreen()
+    if (event.detail>0 && active() && !paused) board.focus({preventScroll:true})
+  } catch {
+    el('status').textContent='Prohlížeč nepovolil změnu režimu celé obrazovky.'
+  }
+}
+document.addEventListener('fullscreenchange',()=>{
+  const expanded=!!document.fullscreenElement
+  fullscreen.setAttribute('aria-pressed',String(expanded))
+  fullscreen.title=expanded?'Zpět do okna':'Celá obrazovka'
+})
 el('sound').onclick=()=>{
   audio.unlock()
   settings.sound=!settings.sound
@@ -147,6 +163,12 @@ el('records').onclick=el('scores-area').onclick=()=>{
 const keys: Record<string,Control>={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'rotate',Enter:'rotate',ArrowDown:'drop',Space:'drop'}
 document.addEventListener('keydown',e=>{
   if (dialog.open || e.altKey || e.ctrlKey || e.metaKey) return
+  if (e.code==='Escape' && document.fullscreenElement) {
+    e.preventDefault()
+    if (!e.repeat) void document.exitFullscreen()
+    return
+  }
+  if (e.target===fullscreen && (e.code==='Enter' || e.code==='Space')) return
   const editing=e.target===nameField
   if (editing && e.code!=='Enter') return
   if (e.code==='KeyM') { if (!e.repeat) el('sound').click(); return }

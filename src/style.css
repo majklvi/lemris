@@ -1,7 +1,7 @@
 :root{color-scheme:dark;font:16px "Courier New",monospace;background:#000;color:white}
 *{box-sizing:border-box}
-body{margin:0;min-height:100svh;display:grid;place-items:center}
-main{width:min(100%,960px,calc((100svh - 52px)*1.6))}
+body{--controls-height:40px;margin:0;min-height:100dvh;display:grid;place-items:center}
+main{width:min(100%,calc((100dvh - var(--controls-height))*1.6))}
 .screen{position:relative;width:100%;aspect-ratio:8/5;background:black;container-type:inline-size}
 canvas{display:block;width:100%;height:100%;image-rendering:pixelated;outline:none}
 [hidden]{display:none!important}
@@ -11,17 +11,16 @@ button{color:#eee;font:inherit;cursor:pointer}
 .spot:active{background:#ffffff20}
 #name{color:transparent;caret-color:white;font:bold 3.1cqw/1 monospace}
 #name:focus{color:white;background:transparent;outline:1px solid silver}
-.controls{display:flex;align-items:center;justify-content:space-between;min-height:40px;padding-top:5px}
+.controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;min-height:var(--controls-height);padding-top:5px}
 nav,.touch{display:flex;gap:4px}nav{margin-left:auto}
 #mix-rule{font-size:clamp(11px,2.4vw,16px)}#mix-rule span:first-child{color:#8fce78}#mix-rule span:last-child{color:#ff9187}
 .controls button,#resume,dialog button{background:#252525;border:1px solid;border-color:#666 #151515 #151515 #666;color:#c5c5c5;min-width:32px;height:29px;font-weight:bold}
 .controls button:hover,.controls button:focus-visible{background:#424242;color:white}
 #sound[aria-pressed=false]{text-decoration:line-through;color:#888}
+#fullscreen[aria-pressed=true]{border-color:#151515 #666 #666 #151515;color:white}
 #overlay{position:absolute;inset:0;background:#0008;display:grid;place-items:center}
 #resume{width:3.2em;height:2.2em;color:white;background:#555}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .touch{display:none}dialog{min-width:min(330px,90vw);border:3px ridge #bbb;background:#aaa;color:#111;max-width:95vw}
 dialog form{display:flex;align-items:center;justify-content:space-between;gap:20px}dialog h1{font-size:1.1em;margin:0}dialog li{padding:.3em}
-@media(pointer:coarse),(max-width:650px){.touch{display:flex}.controls{gap:4px}.controls button{min-width:34px;height:42px}.touch button{width:clamp(34px,10vw,52px)}}
-@media(max-width:600px) and (orientation:portrait){body{align-items:start;padding-top:min(12svh,64px)}}
-@media(max-height:360px) and (orientation:landscape){main{width:min(100%,calc((100svh - 45px)*1.6))}}
+@media(pointer:coarse),(max-width:650px){body{--controls-height:47px}.touch{display:flex}.controls{gap:4px}.controls button{min-width:34px;height:42px}.touch button{width:clamp(34px,10vw,52px)}}

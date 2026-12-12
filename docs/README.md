@@ -2,6 +2,8 @@
 
 **[Hrát Lemris v prohlížeči](https://majklvi.github.io/lemris/)**
 
+Hra se přizpůsobí velikosti okna. Tlačítko **⛶** pod herní plochou přepíná celou obrazovku. Klávesou **Esc** se z ní vrátíš do okna.
+
 Plynulé animace jsou zapnuté při otevření hry. Pro méně pohybu je k dispozici [verze bez mezisnímků](https://majklvi.github.io/lemris/?animace=0).
 
 Webový přepis hry Lemris od Jana „Cajti“ Zeithamla používá TypeScript a Canvas 2D. Obsahuje původní režimy KILLMODE Off a On i režim Mix se zelenými a červenými lumíky.
