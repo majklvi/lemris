@@ -155,8 +155,7 @@ export function menu(c: Context,s: Settings,name: string,results: Result[],editi
 }
 const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)')
 const motionOptions=new URLSearchParams(location.search)
-// Opening the portable index by double-click has no preview URL parameters.
-const defaultMotion=motionOptions.get('animace') ?? (location.protocol==='file:' ? '1' : null)
+const defaultMotion=motionOptions.get('animace') ?? '1'
 function animate(option: string) {
   const choice=motionOptions.get(option) ?? defaultMotion
   return choice==='1' || (choice!=='0' && !reducedMotion.matches)

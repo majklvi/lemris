@@ -2,6 +2,8 @@
 
 **[Hrát Lemris v prohlížeči](https://majklvi.github.io/lemris/)**
 
+Plynulé animace jsou zapnuté při otevření hry. Pro méně pohybu je k dispozici [verze bez mezisnímků](https://majklvi.github.io/lemris/?animace=0).
+
 Webový přepis hry Lemris od Jana „Cajti“ Zeithamla používá TypeScript a Canvas 2D. Obsahuje původní režimy KILLMODE Off a On i režim Mix se zelenými a červenými lumíky.
 
 ## Vývoj a sestavení
@@ -12,6 +14,7 @@ Nainstaluj Node.js 20 a v kořenovém adresáři spusť `npm ci`. Příkaz `npm 
 |---|---|
 | `npm test` | Regresní testy herních pravidel, časování, skóre a obnovy partie |
 | `npm run build` | Kontrola typů a produkční web v adresáři `dist/` |
+| `npm run test:motion` | Porovnání mezisnímků v sestavené hře pomocí místní instalace Google Chrome |
 | `npm run preview` | Místní náhled produkčního sestavení |
 | `npm run build:offline` | Archiv `Lemris-offline.zip` se samostatně hratelným `index.html` |
 
